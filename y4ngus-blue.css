@@ -1,0 +1,53 @@
+
+/* Y4NGUS BLUE EDITION — DUALSHOCK 4 */
+
+.edit .controller.ds4 {
+    filter: drop-shadow(0 0 8px rgba(20, 90, 255, .35));
+}
+
+/* CUERPO Y CONTROLES */
+.edit .button,
+.edit .face,
+.edit .stick,
+.edit .trigger,
+.edit .bumper,
+.edit .back,
+.edit .start {
+    background-color: #103c9c !important;
+    border-color: #347aff !important;
+}
+
+/* BOTONES PLAYSTATION */
+.edit .button-12::after { content: "△"; }
+.edit .button-13::after { content: "○"; }
+.edit .button-14::after { content: "×"; }
+.edit .button-15::after { content: "□"; }
+
+.edit .button-12::after,
+.edit .button-13::after,
+.edit .button-14::after,
+.edit .button-15::after {
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    text-shadow: 0 0 5px #55aaff;
+}
+
+/* PANEL TÁCTIL CON TU AVATAR */
+.edit .touchpad {
+    background-image:
+        url("https://y4ngus.github.io/avatar.png") !important;
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-color: #07152f !important;
+    border: 2px solid #347aff !important;
+    box-shadow: 0 0 12px rgba(25, 100, 255, .5);
+}
+
+/* EFECTO AL PULSAR */
+.edit .pressed {
+    box-shadow:
+        0 0 8px #258aff,
+        0 0 16px #1765ff !important;
+}
