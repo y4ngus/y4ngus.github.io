@@ -143,3 +143,29 @@
     background-size: contain !important;
     background-color: #07152f !important;
 }
+
+/* ===== Y4NGUS - EFECTO AL PULSAR ===== */
+
+.edit .button,
+.edit .face,
+.edit .bumper,
+.edit .trigger,
+.edit .back,
+.edit .start {
+    transition: filter 0.1s ease;
+}
+
+/* Botones y cruceta */
+.edit .button.pressed,
+.edit .face.pressed,
+.edit .bumper.pressed,
+.edit .trigger.pressed,
+.edit .back.pressed,
+.edit .start.pressed {
+    filter: brightness(1.8) drop-shadow(0 0 6px #258aff) !important;
+}
+
+/* Joysticks al pulsarlos */
+.edit .stick.pressed {
+    filter: brightness(1.5) drop-shadow(0 0 8px #258aff) !important;
+}
