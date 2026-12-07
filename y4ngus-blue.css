@@ -51,3 +51,55 @@
         0 0 8px #258aff,
         0 0 16px #1765ff !important;
 }
+
+/* ===== Y4NGUS: FIX FORMAS ORIGINALES PS4 ===== */
+
+/* Botones △ ○ × □ */
+.edit .button {
+    background: url("https://gamepadviewer.com/ps4-assets/face.svgz") !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.edit .button.pressed {
+    background-position-y: 55px !important;
+    filter: brightness(1.35);
+}
+
+/* Cruceta: recuperar su silueta original */
+.edit .face {
+    background: url("https://gamepadviewer.com/ps4-assets/dpad.svgz") !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.edit .face.pressed {
+    background-position-y: 52px !important;
+}
+
+/* Joysticks: forma circular, sin cuadrados */
+.edit .stick {
+    background-image: none !important;
+    background-color: #174cbd !important;
+    border: none !important;
+    border-radius: 50% !important;
+    -webkit-mask: url("https://gamepadviewer.com/ps4-assets/sticks.svgz") !important;
+    mask: url("https://gamepadviewer.com/ps4-assets/sticks.svgz") !important;
+}
+
+/* Brillo azul al pulsar los joysticks */
+.edit .stick.pressed {
+    background-color: #58aaff !important;
+    filter: brightness(1.25);
+}
+
+/* Mantener el logo en el panel táctil */
+.edit .touchpad {
+    background-image: url("https://y4ngus.github.io/avatar.png") !important;
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-color: #07152f !important;
+    border: 2px solid #347aff !important;
+    box-shadow: 0 0 12px rgba(25, 100, 255, .5);
+}
