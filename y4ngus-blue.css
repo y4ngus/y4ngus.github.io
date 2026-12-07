@@ -103,3 +103,43 @@
     border: 2px solid #347aff !important;
     box-shadow: 0 0 12px rgba(25, 100, 255, .5);
 }
+
+/* ===== Y4NGUS - FIX TRANSPARENCIA ===== */
+
+/* Botones △ ○ × □ */
+.edit .ds4 .button {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    mask: none !important;
+    -webkit-mask: none !important;
+}
+
+/* Joysticks: recuperar el sprite circular */
+.edit .ds4 .stick {
+    background-color: transparent !important;
+    background-image: url("https://gamepadviewer.com/ps4-assets/sticks.svgz") !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    mask: none !important;
+    -webkit-mask: none !important;
+}
+
+/* Cruceta */
+.edit .ds4 .face {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    mask: none !important;
+    -webkit-mask: none !important;
+}
+
+/* Mantener el logo */
+.edit .ds4 .touchpad {
+    background-image: url("https://y4ngus.github.io/avatar.png") !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-size: contain !important;
+    background-color: #07152f !important;
+}
